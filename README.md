@@ -105,6 +105,12 @@ The folders keep their original names; the list below is the order to read them 
 
 ---
 
+## End-semester practice
+
+`end_sem_practice/ml_practice_problems_with_solutions.pdf`: 50 pen-and-paper problems across the whole course, with worked solutions at the end. Attempt each problem before reading its solution, and keep answers succinct.
+
+---
+
 ## Labs
 
 The `ml_labs/` folder has fourteen lab experiments with complete, explained code, one folder each; see `ml_labs/README.md` for the list and how to work through them.
